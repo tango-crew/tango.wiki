@@ -1,6 +1,6 @@
 Welcome to the tango wiki!
 
-## Tango is:
+## Tango is
 
 * Mobile;
 * Social Network;
@@ -23,12 +23,12 @@ Welcome to the tango wiki!
 * Works (Instagram/Facebook integration);
 ### Follow/Unfollow hairdressers
 
-## Personas:
+## Personas
 
-### Lu (Hairdresser);
-* She is:
-* Not so much tech savvy;
-*** Although, she knows how to use facebook basically;
+### Lu (Hairdresser)
+* She is
+* Not so much tech savvy
+*** Although, she knows how to use facebook basically
 ** She wants to:
 *** have a profile;
 *** show off her work;
@@ -37,7 +37,7 @@ Welcome to the tango wiki!
 *** publish my price;
 
 ### John
-* He is:
+* He is
 ** Not so much tech savvy;
 *** Although, she knows how to use facebook basically;
 ** He wants to:
@@ -49,18 +49,18 @@ Welcome to the tango wiki!
 
 ### Store
 * Retro
-** it is:
-*** a place with some Hairdressers;
-** have:
-*** an address;
-*** phones;
-*** website;
-*** lots of Hairdressers;
+** it is
+*** a place with some Hairdressers
+** have
+*** an address
+*** phones
+*** website
+*** lots of Hairdressers
 
 # Version 2.0:
-* protip;
-* specials;
+* protip
+* specials
 * details (hair type)
 * services
 * tags (#luzes)
-* reputation;
+* reputation
