@@ -2,11 +2,11 @@ Welcome to the tango wiki!
 
 ## Tango is
 
-* Mobile;
-* Social Network;
-* Integrations:
-1. Instagram;
-2. Facebook;
+* Mobile
+* Social Network
+* Integrations
+1. Instagram
+2. Facebook
 
 # Version 1.0
 
