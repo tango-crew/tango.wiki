@@ -5,23 +5,23 @@ Welcome to the tango wiki!
 * Mobile;
 * Social Network;
 * Integrations:
-** Instagram;
-** Facebook;
+1. Instagram;
+2. Facebook;
 
 # Version 1.0
 
 ## Features
 
-### Login;
-### Timeline;
-### Profile;
+1. Login;
+2. Timeline;
+3. Profile;
 * Name
 * Usename
 * Email
 * Animated picture;
 * Skills;
 * Works (Instagram/Facebook integration);
-### Follow/Unfollow hairdressers
+4. Follow/Unfollow hairdressers
 
 ## Personas
 
