@@ -20,7 +20,7 @@ Welcome to the tango wiki!
 * Email
 * Animated picture;
 * Skills;
-* Works (Instagram/Facebook integration);
+* Looks (pictures on Instagram/Facebook);
 4. Follow/Unfollow hairdressers
 
 ## Personas
@@ -30,22 +30,22 @@ Welcome to the tango wiki!
 * Not so much tech savvy
 *** Although, she knows how to use facebook basically
 ** She wants to:
-*** have a profile;
-*** show off her work;
-*** be found by customers;
-*** have a schedule;
-*** publish my price;
+*** have a profile
+*** show off her work
+*** be found by customers
+*** have a schedule
+*** publish my price
 
 ### John
 * He is
-** Not so much tech savvy;
-*** Although, she knows how to use facebook basically;
-** He wants to:
-*** Find a good hairdresser by location and time;
-*** Booking;
-*** Review;
-*** Ranking;
-*** Comment some look;
+** Not so much tech savvy
+*** Although, she knows how to use facebook basically
+** He wants to
+*** Find a good hairdresser by location and time
+*** Booking
+*** Review
+*** Ranking
+*** Comment some look
 
 ### Store
 * Retro
