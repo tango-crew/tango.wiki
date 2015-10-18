@@ -57,7 +57,7 @@ Welcome to the tango wiki!
 *** website
 *** lots of Hairdressers
 
-# Version 2.0:
+# Version 2.0
 * protip
 * specials
 * details (hair type)
